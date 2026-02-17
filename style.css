@@ -1,0 +1,26 @@
+body {
+    background: linear-gradient(to right, rgb(122, 2, 196), rgb(255, 0, 106), rgb(122, 2, 196));
+    color: white;
+}
+.heading {
+    font-size: 25px;
+    margin: 10px;
+}
+.sub {
+    font-size: 20px;
+    padding: 30px;
+}
+.term {
+    font-size: 20px;
+    padding: 20px;
+}
+.def {
+    font-size: 20px;
+    padding: 20px;
+}
+.def dt {
+    padding: 10px;
+}
+h1 {
+    text-align: center;
+}
